@@ -1,0 +1,11 @@
+{
+  "name": "pioneers-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node backend.js",
+    "build": "echo 'Static files already built'"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
